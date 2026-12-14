@@ -1,6 +1,4 @@
 .venv/ 
-__pycache__/ 
-DATA/
-checkpoints/
+__pycache__/
 DATA/
 checkpoints/
